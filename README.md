@@ -78,7 +78,7 @@
 ## 📁 项目结构
 
 ```
-bring-py/
+pyclassroom/
 ├── backend/                              # 🐍 后端服务（FastAPI）
 │   ├── app/
 │   │   ├── main.py                       # FastAPI 应用入口
@@ -411,7 +411,7 @@ npm run test  # 需要配置 Jest/Vitest
 ## 📞 联系我们
 
 - 项目维护者：高中信息技术教学平台团队
-- 项目地址：[GitHub Repository](https://github.com/kaikailuo/bring-py)
+- 项目地址：[GitHub Repository](https://github.com/W17505111669/pyclassroom)
 
 ---
 
